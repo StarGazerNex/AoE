@@ -13,7 +13,7 @@ A relative map, not a measured one. Everything here is *(suggested)* and can mov
 | [[Ardentia]]                   | West                                                                       | One  day from Deepsteel by carriage                              |
 | [[Nightvale]]                  | South, on the edge of the [[The Evenwood\|Evenwood]]                       | Four days from Deepsteel by carriage; the line ends here         |
 | [[Evenfall]]                   | Deep in the Evenwood                                                       | Eight days on foot from [[Nightvale]]                                |
-| [[Hesperion]]                  | Under the western sea-cliffs                                               | Hidden. The exit is the Gull's Throat cliff.                     |
+| [[Aurelith]]                  | Under the western sea-cliffs                                               | Hidden. The exit is the Gull's Throat cliff.                     |
 | [[Brinewake]]                  | West coast, at the foot of the Gull's Throat                               | By sea, or the [[The Undertow\|Undertow]]                        |
 | [[Saltreach]]                  | Northern salt flats                                                        | Caravan                                                          |
 | [[Smoked Plains]]              | Far north-east, downriver of where the sky city drifts                     | Down the Ashwater river                                          |

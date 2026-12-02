@@ -14,7 +14,6 @@ Dates are in AG (after Gleam). Everything is *(suggested)* unless your own notes
 | ~60     | *[[Lucens Liquidus]]* is written and hidden by the [[Quiet Lamp]].                                                                                          |
 | ~80     | A silver well ruptures in the Smoked Plains. The [[Smoke-Bound]] tradition begins.                                                                          |
 | ~120    | [[Ardentia]]'s well opens. The boom begins.                                                                                                                 |
-| ~145    | [[Hesperion]]'s Sanctuaryum begins the Sacrifice. [[Jophie]] begins Subject:555 ([[CIX]]).                                                                  |
+| ~145    | [[Aurelith]]'s Sanctuaryum begins the Sacrifice. [[Jophie]] begins Subject:555 ([[CIX]]).                                                                  |
 | 155-160 | The [[Ashen-Paw]] civil war.                                                                                                                                |
-| ~160    | [[Allium]] vanishes into the Evenwood.                                                                                                                      |
 | **161** | **The campaign opens.**                                                                                                                                     |

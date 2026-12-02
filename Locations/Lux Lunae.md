@@ -20,7 +20,7 @@ The Coven is divided into four factions, known as Lacus. Each faction has a dist
 
 [[Lacus Solitudinis]] is the faction of scholars, archivists, arcana-mechanics, and quiet keepers of deep secrets. Its members gather, transcribe, and preserve ancient sky-tomes, celestial maps, and forbidden arcane artifacts. Most importantly, Solitudinis maintains the Gleam technology that keeps Lux Lunae airborne, including the ancient leyline engines and skystone foundations that prevent the city from falling.
 
-Above these four factions stands the [[Lunarian Coven]] Council. The Council contains five seats. Four belong to a witch from each of the Lacus factions. The fifth belongs to the Moonarch Superior, the mysterious ruler of Lux Lunae.
+Above these four factions stands the [[Factions/Lunarian Coven]] Council. The Council contains five seats. Four belong to a witch from each of the Lacus factions. The fifth belongs to the Moonarch Superior, the mysterious ruler of Lux Lunae.
 
 No one knows the identity of the [[Moonarch Superior]]. In every public appearance, the Moonarch is shrouded in a black veil that prevents anyone from perceiving their facial features. This concealment has become one of the city’s most enduring mysteries. It is unclear whether the Moonarch hides their identity for protection, tradition, political power, or something far more sinister.
 

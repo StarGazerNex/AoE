@@ -81,4 +81,4 @@ Power sits with the families and investors who bought land early, the arena and 
 - Who actually runs Ardentia: the property families, the operators, the label houses, or someone Convergent?
 - Where is the original well, and who controls access to it?
 - Is [[Glow Gleam Records]] the most powerful of the media houses or just the most visible?
-- How does Ardentia relate to the [[Lunarian Coven]]?
+- How does Ardentia relate to the [[Factions/Lunarian Coven]]?

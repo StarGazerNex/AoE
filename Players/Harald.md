@@ -7,12 +7,13 @@ Hometown: "[[Lux Lunae]]"
 Age: "22"
 Ancestry: Loreborne Skykin
 Class: Moon Witch
+Birthday: 28th of Frostwane
 ---
 Harald is a twenty-two-year-old Skykin born in the floating city of Lux Lunae. He is the first son of [[Shekthar]] (50) and [[Mesli]] (45), and has a younger sister named [[Kaylie]] (19). His family occupies an unusual position within the city: his father belongs to [[Lacus Somniorum]], while his mother belongs to [[Lacus Timoris]]. Because of this, Harald grew up surrounded by two very different but equally influential ways of understanding the world.
 
 From his father, Harald learned to value dreams, omens, celestial patterns, and the long view of history. From his mother, he learned the importance of vigilance, protection, secrecy, and the dangers that can threaten a city suspended in the sky. Rather than forcing him to choose between their perspectives, this upbringing made Harald curious about both. He became someone who wanted to understand not only how Lux Lunae survived, but why it existed in the form it did.
 
-Harald is defined above all by his curiosity. He is deeply interested in the history of the world, the appearance of Gleam, the origins of the [[Lunarian Coven]], the mysterious mind-controlling voice associated with it, and the full truth behind the Ascendancy. He does not simply accept the stories he was raised with. He wants to investigate them, test them, and discover what his city’s leaders may be hiding.
+Harald is defined above all by his curiosity. He is deeply interested in the history of the world, the appearance of Gleam, the origins of the [[Factions/Lunarian Coven]], the mysterious mind-controlling voice associated with it, and the full truth behind the Ascendancy. He does not simply accept the stories he was raised with. He wants to investigate them, test them, and discover what his city’s leaders may be hiding.
 
 When Harald reached the age of twenty—known in Lux Lunae as two hundred and forty-eight moons—he underwent the [[Tidal Lock]]. Like every citizen of the city, he was required to choose a Lacus, swear an oath to protect Lux Lunae, and be ritually drowned in Gleam before emerging reborn. Rather than following either of his parents into Somniorum or Timoris, Harald chose [[Lacus Solitudinis]].
 

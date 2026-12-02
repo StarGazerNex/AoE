@@ -86,7 +86,7 @@ Whatever the method, the Gleam inside a person slowly expands. It is *very* slow
 
 **Reversal.** No one knows of any way to stop or reverse Convergence. *(See open question on the Smoke-Bound method.)*
 
-**The Coven's knowledge.** The [[Lunarian Coven]] believes many things about Gleam, and most are wrong or have been steered by the Reagents. The Coven's beliefs about its own history, its foresight, and the Moonarch may all rest on manipulated information.
+**The Coven's knowledge.** The [[Factions/Lunarian Coven]] believes many things about Gleam, and most are wrong or have been steered by the Reagents. The Coven's beliefs about its own history, its foresight, and the Moonarch may all rest on manipulated information.
 
 ## Knowledge Tiers
 
@@ -96,7 +96,7 @@ Whatever the method, the Gleam inside a person slowly expands. It is *very* slow
 | **[[Wellcities]]** | A sacred gift. Convergence is ascension. |
 | **The Dry** | An omen. A curse. Some are right for the wrong reasons. |
 | **[[Smoke-Bound]]** | A gift with limits, which must be respected. |
-| **[[Lunarian Coven]]** | A source of power and prophecy. Many of its beliefs have been steered. |
+| **[[Factions/Lunarian Coven]]** | A source of power and prophecy. Many of its beliefs have been steered. |
 | **[[Lacus Veris]]** | The long-term effects on a body, from their patients. |
 | **GM only** | Seeds of a dying extra-planar species. |
 

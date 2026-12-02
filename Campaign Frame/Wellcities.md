@@ -69,5 +69,5 @@ Each wellcity governs itself differently, but they share three structures. *(sug
 ## Open Questions
 - Which wellcities exist besides [[Ardentia]]? Are there more than two or three?
 - Do the Convergent of different wellcities talk to each other?
-- How do wellcities regard the [[Lunarian Coven]]: as partners, as rivals, or as competitors for the same secret?
+- How do wellcities regard the [[Factions/Lunarian Coven]]: as partners, as rivals, or as competitors for the same secret?
 - Does the Dry's sealing of wells actually harm a wellcity, or just inconvenience it?
