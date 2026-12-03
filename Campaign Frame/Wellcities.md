@@ -14,11 +14,11 @@ A wellcity is a settlement that grew around a [[Gleam]] well. Residents heal qui
 ## The Three Tiers
 Residents are sorted by how deeply they have immersed, not by birth.
 
-| Tier | Who | Marks | Social position |
-|---|---|---|---|
-| **Dim** | Casual users: they live near the well, carry forged goods, drink on feast days | None visible | The majority. Treated as "not yet", with polite pity. |
-| **Anointed** | Regular bathers | Visible sheen, heightened gifts | Professionals, performers, officials. The aspirational class. |
-| **Convergent** | Those who have [[Convergence\|converged]] | Varies by stage | Many hold leadership roles. Many are kind. Treated with reverence. |
+| Tier           | Who                                                                            | Marks                           | Social position                                                    |
+| -------------- | ------------------------------------------------------------------------------ | ------------------------------- | ------------------------------------------------------------------ |
+| **Dim**        | Casual users: they live near the well, carry forged goods, drink on feast days | None visible                    | The majority. Treated as "not yet", with polite pity.              |
+| **Anointed**   | Regular bathers                                                                | Visible sheen, heightened gifts | Professionals, performers, officials. The aspirational class.      |
+| **Convergent** | Those who have [[Convergence\|converged]]                                      | Varies by stage                 | Many hold leadership roles. Many are kind. Treated with reverence. |
 
 - **Tier and wealth overlap, but don't match.** Immersion costs money (private baths, anointing fees), so the rich tend to be Anointed. Some poor residents bathe far beyond what they can afford in exchange for a debt or a job, so they are Anointed and still live in the old districts. *(suggested)*
 - **Social mobility runs one way.** Nobody becomes Dim again. People who stop using Gleam are called "dried out" and are treated with suspicion by both sides. *(suggested)*

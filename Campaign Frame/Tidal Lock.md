@@ -5,7 +5,6 @@ aliases:
   - The Drowning
   - Rite of Oaths
 ---
-
 ## Common Knowledge
 The Tidal Lock is the coming-of-age rite of [[Lux Lunae]]. At the age of twenty, or 248 moons by Lunarian reckoning, every citizen must choose a Lacus, swear an oath to protect the floating city, and be drowned in [[Gleam]]. They emerge "reborn", bound to the city and to the Coven.
 

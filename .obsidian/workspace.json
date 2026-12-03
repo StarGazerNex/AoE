@@ -11,14 +11,10 @@
             "id": "a37e168b11759fa7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "vault/Locations/The Undertow.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "The Undertow"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           },
           {
@@ -27,16 +23,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Locations/Nightvale.md",
+                "file": "NPCs/Deepsteel/Zaziel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Nightvale"
+              "title": "Zaziel"
+            }
+          },
+          {
+            "id": "426367d72566779a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Frame/Story plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Story plan"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -114,7 +124,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Locations/Nightvale.md",
+                "file": "Campaign Frame/Story plan.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -203,43 +213,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "0feaf1f2813e8be0",
+  "active": "426367d72566779a",
   "lastOpenFiles": [
-    "Campaign Frame/Timeline.md",
-    "Campaign Frame/Wellcities.md",
-    "Campaign Frame/Geography.md",
-    "Campaign Frame/The Closing.md",
     "Campaign Frame/The Vael.md",
-    "NPCs/Sunna.md",
-    "vault/NPCs/Ardentia/Merrow Vale.md",
-    "NPCs/Visindi.md",
-    "NPCs/Zaziel.md",
-    "NPCs/Nightvale/Allium.md",
-    "vault/Locations/Aurelith.md",
-    "Players/Nymestria.md",
-    "NPCs/Dahlia.md",
-    "vault/00 Start Here.md",
-    "vault/NPCs/Ambriel.md",
-    "Players/Characterbook/Titania Characterbook.md",
-    "Players/Characterbook/Nymestria Characterbook.md",
-    "Players/Characterbook/Mog'el Characterbook.md",
-    "Players/Characterbook/Luster Characterbook.md",
-    "Players/Characterbook/Harald Characterbook.md",
-    "vault/Locations/Brinewake.md",
-    "vault/Locations/Hearth-Under-Hill.md",
-    "vault/Locations/Harrow's Landing.md",
-    "vault/Locations/Evenfall.md",
-    "vault/Locations/Crystalight.md",
-    "vault/Factions/Smoke-Bound.md",
+    "Campaign Frame/Story plan.md",
+    "Players/Luster.md",
+    "NPCs/Deepsteel/Jophie.md",
+    "Factions/The Sanctuaryum.md",
+    "NPCs/Deepsteel/Zaziel.md",
+    "NPCs/Aurelith/Dahlia.md",
+    "NPCs/Aurelith/Ambriel.md",
+    "NPCs/Ardentia/Roger Lomazin.md",
+    "NPCs/Ardentia/Madeline Lomazin.md",
+    "NPCs/Ardentia/Dione Steels.md",
+    "NPCs/Lux Lunae/Sunna.md",
+    "NPCs/Lux Lunae/Visindi.md",
+    "Campaign Frame/Distinctions.md",
+    "NPCs/Deepsteel",
+    "NPCs/Ardentia",
+    "NPCs/Aurelith",
+    "Campaign Frame/Gleam.md",
+    "Campaign Frame/Geography.md",
+    "Campaign Frame/Gleam Clock.md",
+    "Campaign Frame/Overview.md",
+    "Campaign Frame/Tidal Lock.md",
+    "Campaign Frame/The Closing.md",
+    "Campaign Frame/Wellcities.md",
+    "Campaign Frame/Convergence.md",
+    "Campaign Frame/Timeline.md",
+    "Locations/The Silver Lake.md",
+    "Locations/Lux Lunae.md",
+    "Locations/Ardentia.md",
     "Players/Characterbook",
     "Untitled",
     "vault/Story",
     "vault/NPCs/Smoked Plains",
     "vault/NPCs/Nightvale",
     "vault/NPCs/Lux Lunae",
-    "vault/NPCs/Hesperion",
-    "vault/NPCs/Dry",
-    "vault/NPCs/Deepsteel",
-    "vault/NPCs/Ardentia"
+    "vault/NPCs/Hesperion"
   ]
 }

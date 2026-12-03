@@ -4,7 +4,6 @@ tags:
 aliases:
   - Ascension
 ---
-
 ## Common Knowledge
 Convergence is the final, willing transformation of a long-term [[Gleam]] user into something the faithful call complete. Residents of the [[Wellcities]] treat it as ascension. Outsiders call it burnout or worse. Many Convergent hold leadership roles, and many are kind.
 
